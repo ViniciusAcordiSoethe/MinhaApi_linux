@@ -1,0 +1,98 @@
+## =============== ##
+## .NET / ASP.NET ##
+## =============== ##
+
+# Compiled binaries
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+*.dll
+*.exe
+*.app
+*.log
+*.cache
+*.pdb
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+.idea/
+
+# Rider
+*.sln.iml
+
+# Test results
+TestResult*/
+build/
+*.coverage
+*.coveragexml
+
+# Auto-generated files
+Generated\ Files/
+launchSettings.json
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+packages/
+*.lock.json
+
+# Entity Framework migrations binary output
+Migrations/obj/
+Migrations/bin/
+
+# Logs and local data
+logs/
+*.log
+*.tmp
+*.bak
+*.db
+*.db-shm
+*.db-wal
+
+# Docker stuff
+docker-compose.override.yml
+.env
+*.pid
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Secrets
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# macOS / Linux system files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Build folders for publish
+wwwroot/dist/
+publish/
